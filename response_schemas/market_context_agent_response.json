@@ -1,0 +1,76 @@
+{
+  "agent_name": "Market Context Agent",
+  "agent_id": "69a085483d02513103740083",
+  "description": "Researches broad market indices, sector performance, macroeconomic news, and relevant headlines that may impact the user's portfolio stocks",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "market_overview": {
+      "sp500": "string",
+      "nasdaq": "string",
+      "dow_jones": "string",
+      "market_sentiment": "string"
+    },
+    "sector_performance": [
+      {
+        "sector": "string",
+        "performance": "string",
+        "trend": "string"
+      }
+    ],
+    "macro_indicators": {
+      "treasury_yield_10y": "string",
+      "inflation_latest": "string",
+      "fed_commentary": "string"
+    },
+    "key_headlines": [
+      {
+        "headline": "string",
+        "impact": "string"
+      }
+    ],
+    "upcoming_events": [
+      {
+        "event": "string",
+        "date": "string",
+        "potential_impact": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "market_overview": {
+      "sp500": "sample string",
+      "nasdaq": "sample string",
+      "dow_jones": "sample string",
+      "market_sentiment": "sample string"
+    },
+    "sector_performance": [
+      {
+        "sector": "sample string",
+        "performance": "sample string",
+        "trend": "sample string"
+      }
+    ],
+    "macro_indicators": {
+      "treasury_yield_10y": "sample string",
+      "inflation_latest": "sample string",
+      "fed_commentary": "sample string"
+    },
+    "key_headlines": [
+      {
+        "headline": "sample string",
+        "impact": "sample string"
+      }
+    ],
+    "upcoming_events": [
+      {
+        "event": "sample string",
+        "date": "sample string",
+        "potential_impact": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}

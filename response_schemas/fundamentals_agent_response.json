@@ -1,0 +1,52 @@
+{
+  "agent_name": "Fundamentals Agent",
+  "agent_id": "69a085483d02513103740081",
+  "description": "Researches latest earnings reports, P/E ratios, revenue growth, analyst ratings, and financial health indicators for each watchlist stock",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "stocks": [
+      {
+        "ticker": "string",
+        "latest_eps": "string",
+        "eps_estimate": "string",
+        "next_earnings_date": "string",
+        "pe_ratio_trailing": "string",
+        "pe_ratio_forward": "string",
+        "revenue_latest": "string",
+        "revenue_growth_yoy": "string",
+        "profit_margin": "string",
+        "debt_to_equity": "string",
+        "dividend_yield": "string",
+        "analyst_consensus": "string",
+        "price_target": "string",
+        "notable_developments": "string"
+      }
+    ],
+    "analysis_timestamp": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "stocks": [
+      {
+        "ticker": "sample string",
+        "latest_eps": "sample string",
+        "eps_estimate": "sample string",
+        "next_earnings_date": "sample string",
+        "pe_ratio_trailing": "sample string",
+        "pe_ratio_forward": "sample string",
+        "revenue_latest": "sample string",
+        "revenue_growth_yoy": "sample string",
+        "profit_margin": "sample string",
+        "debt_to_equity": "sample string",
+        "dividend_yield": "sample string",
+        "analyst_consensus": "sample string",
+        "price_target": "sample string",
+        "notable_developments": "sample string"
+      }
+    ],
+    "analysis_timestamp": "sample string",
+    "summary": "sample string"
+  }
+}

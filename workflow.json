@@ -1,0 +1,49 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Scheduled Trigger / Manual Run",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Stock Analysis Manager",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "price_agent",
+      "type": "Agent",
+      "label": "Price Movement Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "fundamentals_agent",
+      "type": "Agent",
+      "label": "Fundamentals Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "market_agent",
+      "type": "Agent",
+      "label": "Market Context Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Email Report / Dashboard",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "price_agent" },
+    { "source": "manager_agent", "target": "fundamentals_agent" },
+    { "source": "manager_agent", "target": "market_agent" },
+    { "source": "price_agent", "target": "output_node" },
+    { "source": "fundamentals_agent", "target": "output_node" },
+    { "source": "market_agent", "target": "output_node" }
+  ]
+}

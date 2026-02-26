@@ -1,0 +1,52 @@
+{
+  "agent_name": "Stock Analysis Manager",
+  "agent_id": "69a085726e827eaf7ecbd05c",
+  "description": "Coordinates three research sub-agents, aggregates their outputs into a single formatted stock analysis report, and sends the final report via Gmail",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_title": "string",
+    "report_date": "string",
+    "executive_summary": "string",
+    "stocks_analyzed": [
+      {
+        "ticker": "string",
+        "price_summary": "string",
+        "fundamentals_summary": "string",
+        "outlook": "string"
+      }
+    ],
+    "market_context_summary": "string",
+    "action_items": [
+      {
+        "item": "string",
+        "priority": "string"
+      }
+    ],
+    "email_status": "string",
+    "email_recipient": "string"
+  },
+  "example_response": {
+    "report_title": "sample string",
+    "report_date": "sample string",
+    "executive_summary": "sample string",
+    "stocks_analyzed": [
+      {
+        "ticker": "sample string",
+        "price_summary": "sample string",
+        "fundamentals_summary": "sample string",
+        "outlook": "sample string"
+      }
+    ],
+    "market_context_summary": "sample string",
+    "action_items": [
+      {
+        "item": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "email_status": "sample string",
+    "email_recipient": "sample string"
+  }
+}

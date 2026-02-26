@@ -1,0 +1,50 @@
+{
+  "agent_name": "Price Movement Agent",
+  "agent_id": "69a08547bdc02ec5a3fc1ece",
+  "description": "Researches current stock prices, daily/weekly price changes, volume trends, 52-week ranges, and key technical signals for each stock in the watchlist",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "stocks": [
+      {
+        "ticker": "string",
+        "current_price": "string",
+        "daily_change": "string",
+        "daily_change_percent": "string",
+        "weekly_change_percent": "string",
+        "fifty_two_week_high": "string",
+        "fifty_two_week_low": "string",
+        "volume": "string",
+        "avg_volume": "string",
+        "moving_avg_50": "string",
+        "moving_avg_200": "string",
+        "rsi": "string",
+        "technical_signals": "string"
+      }
+    ],
+    "analysis_timestamp": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "stocks": [
+      {
+        "ticker": "sample string",
+        "current_price": "sample string",
+        "daily_change": "sample string",
+        "daily_change_percent": "sample string",
+        "weekly_change_percent": "sample string",
+        "fifty_two_week_high": "sample string",
+        "fifty_two_week_low": "sample string",
+        "volume": "sample string",
+        "avg_volume": "sample string",
+        "moving_avg_50": "sample string",
+        "moving_avg_200": "sample string",
+        "rsi": "sample string",
+        "technical_signals": "sample string"
+      }
+    ],
+    "analysis_timestamp": "sample string",
+    "summary": "sample string"
+  }
+}

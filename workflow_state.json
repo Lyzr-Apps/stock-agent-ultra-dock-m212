@@ -1,0 +1,29 @@
+{
+  "agents": {
+    "manager": {
+      "id": "69a085726e827eaf7ecbd05c",
+      "name": "Stock Analysis Manager"
+    },
+    "price_movement": {
+      "id": "69a08547bdc02ec5a3fc1ece",
+      "name": "Price Movement Agent"
+    },
+    "fundamentals": {
+      "id": "69a085483d02513103740081",
+      "name": "Fundamentals Agent"
+    },
+    "market_context": {
+      "id": "69a085483d02513103740083",
+      "name": "Market Context Agent"
+    }
+  },
+  "schedule": {
+    "id": "69a0857825d4d77f732e6f90",
+    "agent_id": "69a085726e827eaf7ecbd05c",
+    "cron_expression": "0 7 * * *",
+    "timezone": "America/New_York",
+    "is_active": false
+  },
+  "workflow_type": "manager-subagent",
+  "tools": ["GMAIL_SEND_EMAIL"]
+}
